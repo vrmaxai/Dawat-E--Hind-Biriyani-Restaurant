@@ -53,11 +53,11 @@ const CLIENT_CONFIG = {
   logoInitials: "DH",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJA6oy3AVZ7TkRSHvf-9mNSTw",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Dawat+E-Hind+Biryani+Jogipur+Canal+Road+Kanti+Factory+Rd+near+Malti+Hospital+Sanjay+Gandhi+Nagar+Kankarbagh+Patna+Bihar+800026",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/dawat5149?bqrl=dzB5YjlvdzNpcmk0",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
